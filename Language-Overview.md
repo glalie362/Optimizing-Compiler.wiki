@@ -6,6 +6,13 @@
 
 ### Language Constructs
 
+#### Function Definition
+```
+function my_function (const x : int) : int {
+  return x + 5
+}
+```
+
 #### Variable Declaration
 - Mutable Form `var x : int = 0`
 - Constant Form `const x : int = 0`
