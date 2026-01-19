@@ -6,6 +6,10 @@
 
 ### Language Constructs
 
+#### Variable Declaration
+- Mutable Form `var x : int = 0`
+- Constant Form `const x : int = 0`
+
 #### Branching
 - Statement Form `if x do y`
 - Expression Form `const a : int = if x then b else c`
