@@ -1,1 +1,1 @@
-Welcome to the Optimizing-Compiler wiki!
+Welcome to the Wiki!
